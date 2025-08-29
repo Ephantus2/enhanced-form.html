@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Enhanced HTML5 Form</title>
+  <link rel="stylesheet" href="file.css">
+</head>
+<body>
+
+  <header>
+    <h1>Enhanced HTML5 Form Example</h1>
+  </header>
+
+  <main>
+    <section>
+      <h2>About This Page</h2>
+      <p>This page demonstrates a complete and accessible HTML5 form, as well as structured content like lists, tables, and media.</p>
+    </section>
+
+    <section>
+      <h2>Key Features</h2>
+      <ul>
+        <li>Semantic HTML layout</li>
+        <li>HTML5 validation</li>
+        <li>Various input types</li>
+        <li>Responsive and accessible</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>User Registration Form</h2>
+      <form action="#" method="post" autocomplete="on">
+        <label for="fullname">Full Name:</label>
+        <input type="text" id="fullname" name="fullname" placeholder="Jane Doe" required />
+
+        <label for="email">Email Address:</label>
+        <input type="email" id="email" name="email" placeholder="jane@example.com" required />
+
+        <label for="password">Password:</label>
+        <input type="password" id="password" name="password" placeholder="At least 6 characters" minlength="6" required />
+
+        <label for="age">Age:</label>
+        <input type="number" id="age" name="age" min="18" max="100" required />
+
+        <label for="dob">Date of Birth:</label>
+        <input type="date" id="dob" name="dob" required />
+
+        <label for="gender">Gender:</label>
+        <select id="gender" name="gender" required>
+          <option value="">--Please choose--</option>
+          <option value="female">Female</option>
+          <option value="male">Male</option>
+          <option value="nonbinary">Non-binary</option>
+          <option value="prefernot">Prefer not to say</option>
+        </select>
+
+        <label>Preferred Contact Method:</label>
+        <input type="radio" id="contact-email" name="contact" value="email" required />
+        <label for="contact-email">Email</label>
+        <input type="radio" id="contact-phone" name="contact" value="phone" />
+        <label for="contact-phone">Phone</label>
+
+        <label for="newsletter">
+          <input type="checkbox" id="newsletter" name="newsletter" checked />
+          Subscribe to newsletter
+        </label>
+
+        <label for="profile-pic">Upload Profile Picture:</label>
+        <input type="file" id="profile-pic" name="profile-pic" accept="image/*" />
+
+        <label for="bio">Short Bio:</label>
+        <textarea id="bio" name="bio" rows="4" placeholder="Tell us about yourself..."></textarea>
+
+        <label for="userid">User ID (readonly):</label>
+        <input type="text" id="userid" value="USER12345" readonly />
+
+        <div class="form-buttons">
+          <button type="submit">Submit</button>
+          <button type="reset">Reset</button>
+        </div>
+      </form>
+    </section>
+
+    <section>
+      <h2>Sample User Table</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Name</th>
+            <th>Email</th>
+            <th>Subscribed</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Jane Doe</td>
+            <td>jane@example.com</td>
+            <td>Yes</td>
+          </tr>
+          <tr>
+            <td>John Smith</td>
+            <td>john@example.com</td>
+            <td>No</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section>
+      <h2>Media Example</h2>
+      <p>Here is an example image and audio element:</p>
+      <img src="https://via.placeholder.com/600x200?text=Sample+Image" alt="Sample placeholder image" />
+      <audio controls>
+        <source src="https://www.w3schools.com/html/horse.mp3" type="audio/mpeg">
+        Your browser does not support the audio element.
+      </audio>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Enhanced Form Inc.</p>
+  </footer>
+
+</body>
+</html>
